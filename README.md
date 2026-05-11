@@ -1,16 +1,142 @@
-# React + Vite
+#  Personal Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive portfolio website built using **React.js** and **Vite** to showcase my skills, services, projects, and contact information.
 
-Currently, two official plugins are available:
+This project highlights my frontend development journey, technical skills, and personal projects with a clean and interactive user interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+#  Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+✅ Responsive Design  
+✅ Smooth Scrolling Navigation  
+✅ Home Section  
+✅ About Section  
+✅ Skills Section  
+✅ Services Section  
+✅ My Work / Projects Section  
+✅ Contact Section  
+✅ Modern UI Design  
+✅ React Functional Components  
+✅ Reusable Components Structure  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+#  Technologies Used
+
+- React.js
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+#  Folder Structure
+portfolio/
+│
+├── public/
+├── src/
+│   ├── assets/
+│   ├── Components/
+│   │   ├── Navbar/
+│   │   ├── Hero/
+│   │   ├── About/
+│   │   ├── Services/
+│   │   ├── MyWork/
+│   │   ├── Contact/
+│   │   └── Footer/
+│   │
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── package.json
+├── vite.config.js
+└── README.md
+
+#  Installation & Setup
+
+## 1️⃣ Clone Repository
+
+git clone https://github.com/your-username/portfolio.git
+
+## 2️⃣ Navigate to Project Folder
+cd portfolio
+## 3️⃣ Install Dependencies
+npm install
+## 4️⃣ Start Development Server
+npm run dev
+## 5️⃣ Open in Browser
+http://localhost:5173
+# 💻 Sample React Component
+```jsx
+import React from 'react'
+
+const Hero = () => {
+  return (
+    <div>
+      <h1>Hello, I'm Rahul</h1>
+      <p>Frontend Developer</p>
+    </div>
+  )
+}
+
+export default Hero
+
+# Smooth Scroll Example
+
+```jsx
+const handleScroll = (section) => {
+  const element = document.getElementById(section)
+
+  if (element) {
+    window.scrollTo({
+      top: element.offsetTop - 50,
+      behavior: 'smooth'
+    })
+  }
+}
+
+#  Website Sections
+##  Home
+Displays introduction and welcome section.
+
+##  About
+Shows personal information and development journey.
+
+##  Skills
+Highlights technical skills and technologies.
+
+## Services
+Displays services and expertise areas.
+
+##  My Work
+Showcases portfolio projects and works.
+
+##  Contact
+Allows users to connect and communicate.
+
+# Project Purpose
+
+This project was created to:
+
+- Practice React.js development
+- Build a professional portfolio website
+- Improve frontend development skills
+- Showcase personal projects and abilities
+#  Future Improvements
+- Dark Mode
+- Backend Contact Form
+- Project Filtering
+- Animations
+- Mobile Menu
+- Deployment with Custom Domain
+#  Author
+
+## Rahul Ojhaiya
+
+BCA Student | Frontend Developer | React Learner
+
+---
+
+# Support
+
+If you like this project, give it a ⭐ on GitHub.
