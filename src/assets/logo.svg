@@ -1,0 +1,19 @@
+<svg width="109" height="57" viewBox="0 0 109 57" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <!-- Gradient shape (same as original) -->
+  <defs>
+    <linearGradient id="paint0_linear" x1="0" y1="0" x2="109" y2="57" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED"></stop>
+      <stop offset="1" stop-color="#06B6D4"></stop>
+    </linearGradient>
+  </defs>
+
+  <!-- Abstract shape -->
+  <path d="M68 42.39C68 41.34 68.91 40.53 69.95 40.65L101.25 44.14C105.23 44.58 108.59 41.23 108.16 37.25C107.71 33.12 103.43 30.56 99.58 32.13L70.42 44.02C69.26 44.49 68 43.64 68 42.39Z" fill="url(#paint0_linear)"></path>
+
+  <!-- TEXT replaced -->
+  <text x="0" y="40" font-size="22" font-weight="600" fill="white" font-family="Segoe UI, Arial, sans-serif">
+    Rahul
+  </text>
+
+</svg>

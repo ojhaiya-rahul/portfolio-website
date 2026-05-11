@@ -1,0 +1,115 @@
+.mywork {
+  margin: 80px 170px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.mywork-title {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.mywork-title h1 {
+  font-size: 80px;
+  font-weight: 600;
+}
+
+.mywork-title img {
+  width: 100px;
+}
+
+.mywork-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.mywork-format {
+  background: #262626;
+  padding: 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.mywork-format:hover {
+  transform: translateY(-10px);
+  background: #3d3d3d;
+}
+
+.mywork-format img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.mywork-format h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.mywork-format p {
+  font-size: 14px;
+  color: #a0a0a0;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.mywork-readmore {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  color: #ff6b6b;
+}
+
+.mywork-readmore img {
+  width: 15px;
+  height: auto;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .mywork {
+    margin: 40px 20px;
+    gap: 30px;
+  }
+
+  .mywork-title h1 {
+    font-size: 50px;
+  }
+
+  .mywork-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .mywork-format {
+    padding: 20px;
+    text-align: center;
+  }
+
+  .mywork-format img {
+    height: 180px;
+    margin-bottom: 20px;
+  }
+
+  .mywork-format h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+  }
+
+  .mywork-format p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+  }
+
+  .mywork-readmore {
+    justify-content: center;
+  }
+}
